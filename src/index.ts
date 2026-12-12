@@ -1,7 +1,5 @@
-import * as sortImports from '@trivago/prettier-plugin-sort-imports'
-import type { Config, Plugin } from 'prettier'
-
-const sortImportsPlugin = (sortImports as unknown as { default: Plugin }).default
+import sortImportsPlugin from '@trivago/prettier-plugin-sort-imports'
+import type { Config } from 'prettier'
 
 export const config: Config = {
   printWidth: 120,
